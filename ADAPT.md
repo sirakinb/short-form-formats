@@ -16,7 +16,7 @@ Open `brand/brand.json` and change:
 Follow the quick start in each `starters/*/README.md`. Put the results side by side. If something looks off-brand, fix `brand.json` first, then the starter, so the fix applies everywhere.
 
 ## 3. Pick your two or three formats (5 minutes)
-You don't need all ten. A common set:
+You don't need all sixteen. A common set:
 - **Personal brand:** talking head + news carousel.
 - **Product or startup:** game parody or animated explainer + news carousel.
 - **Faceless account:** faceless explainer + reference remakes + carousels.

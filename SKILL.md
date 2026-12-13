@@ -1,11 +1,11 @@
 ---
 name: short-form-formats
-description: Make proven short-form video and carousel formats (talking head, faceless explainer, reference remake, cinematic explainer, avatar creator, game parody, mascot series, animated explainer, AI video with overlays, news carousel) in your own brand. Use when asked for a reel, TikTok, Short or carousel, when given a reference to remake, for a cover or caption, or to pick a format for a topic. Holds per-format steps, runnable Remotion, HyperFrames and carousel starters, and shared rules for script, voice, sound, motion, covers and posting.
+description: Make proven short-form video and carousel formats (talking head, faceless explainer, reference remake, cinematic explainer, avatar creator, game parody, mascot series, animated explainer, AI video with overlays, news carousel, split-screen news, green-screen news, call clips, clip cleanup, AI drama series, talk to your AI, sponsored posts) in your own brand. Use when asked for a reel, TikTok, Short or carousel, when given a reference to remake, for a cover or caption, or to pick a format for a topic. Holds per-format steps, runnable Remotion, HyperFrames and carousel starters, and shared rules for script, voice, sound, motion, covers and posting.
 ---
 
 # Short-form formats
 
-Ten formats that were each delivered and tested on real accounts. Each has a guide in `formats/`, pictures in `examples/`, and most have a runnable starter in `starters/`.
+Sixteen formats that were each delivered and tested on real accounts. Each has a guide in `formats/`, pictures in `examples/`, and most have a runnable starter in `starters/`.
 
 **First, read `brand/brand.json`.** It holds the user's colours, fonts, logo, voice, CTA and banned phrases. If it still says "Your Brand", ask the user to fill it in (see `ADAPT.md`) before making anything they'll post.
 
@@ -23,8 +23,15 @@ Ten formats that were each delivered and tested on real accounts. Each has a gui
 | An animated feature, number, news or checklist reel | Animated explainer | `formats/animated-explainer.md` | `starters/remotion-kit` |
 | Cinematic AI shots with designed overlays | AI video with overlays | `formats/ai-video-overlay.md` | `starters/remotion-kit` |
 | A photo carousel: a launch or a how-to | News carousel | `formats/news-carousel.md` | `starters/carousel` |
+| News or a hot take with official footage on top, you below | Split-screen news | `formats/split-screen-news.md` | reel-formats `templates/rpn-talking-head` |
+| One news item with official documents behind you | Green-screen news | `formats/green-screen-news.md` | reel-formats `templates/green-screen-news` |
+| Clips of the host from a long call or livestream recording | Call clips | `formats/call-clips.md` | reel-formats `templates/call-clips` |
+| Fix someone else's finished selfie video | Clip cleanup | `formats/clip-cleanup.md` | reel-formats `templates/quick-cleanup` |
+| An episodic AI drama with a fixed cast | AI drama series | `formats/ai-drama-series.md` | — |
+| A tutorial that talks to the viewer's AI voice mode | Talk to your AI | `formats/talk-to-your-ai.md` | — |
+| A paid collab or brand deal (any format) | Sponsored post | `shared/sponsored-posts.md` | — |
 
-If two fit, ask one short question. News about a tool → talking head. A reference link → run `shared/reference-intake.md` first.
+If two fit, ask one short question. News about a tool → split-screen news or talking head. A reference link → run `shared/reference-intake.md` first.
 
 ## 2. Shared steps (every format)
 1. **Angle:** start from what the user is excited about (`shared/script-and-captions.md`).
@@ -41,6 +48,7 @@ If two fit, ask one short question. News about a tool → talking head. A refere
 - No banned phrases from `brand.json`.
 - Never a real person's likeness except the user's own, unless they have written permission.
 - AI-content label on for avatars, AI characters and AI video.
-- "Comment WORD" CTAs only when DM automation is live.
+- "Comment WORD" CTAs only on Instagram or Facebook, with a comment-to-DM automation on that post (`shared/comment-to-dm.md`).
+- Sponsored posts: on-screen disclosure, platform toggles, the sponsor's approval first (`shared/sponsored-posts.md`).
 - Keys live in `.env`. Never print or commit them.
 - Never post, schedule or send without the user's yes.

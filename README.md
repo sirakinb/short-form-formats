@@ -1,8 +1,8 @@
 # Short-form formats
 
-A kit for making short-form videos and carousels that hold attention: ten formats tested on real TikTok and Instagram accounts, with step-by-step guides, runnable starters and the design, motion and sound rules behind them. Point it at your own brand kit and every format comes out in your colours, fonts and voice.
+A kit for making short-form videos and carousels that hold attention: sixteen formats tested on real TikTok, Instagram and Facebook accounts, with step-by-step guides, runnable starters and the design, motion and sound rules behind them. Point it at your own brand kit and every format comes out in your colours, fonts and voice.
 
-![All ten formats](gallery/overview.jpg)
+![The first ten formats](gallery/overview.jpg)
 
 ## What's inside
 
@@ -30,6 +30,16 @@ A kit for making short-form videos and carousels that hold attention: ten format
 | [Animated explainer](formats/animated-explainer.md) | Team, counter, news and listicle reels with real screenshots | Remotion | `remotion-kit` |
 | [AI video with overlays](formats/ai-video-overlay.md) | Cinematic AI shots with designed title bars and icon pops | Video model + Remotion | `remotion-kit` |
 | [News carousel](formats/news-carousel.md) | 7–10 slide photo carousels for launches and how-tos | Python + HTML + Chrome | `carousel` |
+| [Split-screen news](formats/split-screen-news.md) | Official footage on top, you below with a depth look, mono seam captions, photo-title open | Remotion | [reel-formats template](https://github.com/sirakinb/reel-formats/tree/main/templates/rpn-talking-head) |
+| [Green-screen news](formats/green-screen-news.md) | You cut out in front of the source pages, pushing in on the highlighted line | Remotion | [reel-formats template](https://github.com/sirakinb/reel-formats/tree/main/templates/green-screen-news) |
+| [Call clips](formats/call-clips.md) | Vertical clips of the host from a long call recording, guests never in frame | Python + ffmpeg | [reel-formats template](https://github.com/sirakinb/reel-formats/tree/main/templates/call-clips) |
+| [Clip cleanup](formats/clip-cleanup.md) | Someone else's selfie video made louder, tighter and graded, in their own look | ffmpeg | [reel-formats template](https://github.com/sirakinb/reel-formats/tree/main/templates/quick-cleanup) |
+| [AI drama series](formats/ai-drama-series.md) | Original episodic drama with a fixed AI cast, cold open and burned-in subtitles | Image model + video model + ElevenLabs | — |
+| [Talk to your AI](formats/talk-to-your-ai.md) | A selfie tutorial that speaks to the viewer's AI voice mode, setup in the caption | ffmpeg + ASS captions | — |
+
+The newer formats link to working implementations in the companion repo, [reel-formats](https://github.com/sirakinb/reel-formats), which is the same system in one creator's brand. Copy a template from there and point it at your `brand.json`.
+
+Paid collabs and "comment WORD" CTAs have their own guides: [shared/sponsored-posts.md](shared/sponsored-posts.md) and [shared/comment-to-dm.md](shared/comment-to-dm.md).
 
 ## Quick start
 

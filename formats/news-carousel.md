@@ -36,3 +36,15 @@ What the starter makes:
 - Your product is the helper, not the hook. Our one product-led carousel got about a tenth of the plays of the hook-led ones.
 - The carousel with copy-paste steps got the most saves and shares. Every carousel needs at least one slide someone would save.
 - Real screenshots only, cropped to the part that proves the step.
+
+## Daily news account variant
+
+![Daily news template](../examples/news-carousel/daily-news-template.jpg)
+
+For an account that posts a news carousel every day (we run one for a small media brand):
+- **Slides:** a photo-title cover (real image in the top 840 px, condensed headline fitted to 2–4 lines), then receipts that prove the story (highlighted page or filing screenshots, verbatim quote cards, dated timelines, number rows), then an end card with the account's one-line promise and a follow button.
+- **Pick stories with a score:** rate each 1–5 on the turn, who cares, the hero image, the receipts and the size. Build only at 19 of 25 or more, and keep 2 built backups ready.
+- **Fact sheet first:** anything in quote marks is verbatim from a page you opened; live counts are a floor ("550+ likes"); rumours are labelled as rumours.
+- **Mix:** about a quarter "internet reacts", a third receipts, and at least 1 post in 3 an evergreen gift pack (prompts or a guide) delivered by comment-to-DM on Instagram (`shared/comment-to-dm.md`). On TikTok, post the same slides minus the gift slide, with the prompts in the caption.
+- **Caption:** 1–3 plain sentences ending on the best detail, then `Source:` (outlets and dates) and `Photos:` (a credit for every image), then 3–5 hashtags.
+- Public figures' news and press photos are fine on a news account when credited; never generated or edited likenesses, and never private people.
